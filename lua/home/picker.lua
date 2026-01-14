@@ -71,7 +71,7 @@ function P.open(opts)
   end
 
   local idx_w = 2
-  local time_w = U.dw("YYYY-MM-DD HH:MM")
+  local time_w = U.dw("DD-MM-YYYY HH:MM")
   local gap = 2
   local name_w = math.max(10, win_w - idx_w - time_w - (gap * 2))
 
